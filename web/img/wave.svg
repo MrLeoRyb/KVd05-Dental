@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 90" preserveAspectRatio="none" role="presentation">
+  <path d="M0 60 C 240 20, 480 90, 720 55 C 960 20, 1200 75, 1440 40 L 1440 90 L 0 90 Z" fill="#FFFFFF"/>
+  <path d="M0 75 C 260 45, 520 95, 780 68 C 1040 42, 1240 85, 1440 60 L 1440 90 L 0 90 Z" fill="#F7FAFB" opacity="0.7"/>
+</svg>

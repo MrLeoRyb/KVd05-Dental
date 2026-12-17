@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Светлая иллюстрация: улыбающийся зуб в стоматологической клинике">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF4F8"/>
+      <stop offset="1" stop-color="#F7FAFB"/>
+    </linearGradient>
+    <linearGradient id="tooth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F1F6"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7FC8A9"/>
+      <stop offset="1" stop-color="#5BB48F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- фон -->
+  <rect width="640" height="480" rx="24" fill="url(#sky)"/>
+
+  <!-- мягкие облака -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="120" cy="90" rx="70" ry="26"/>
+    <ellipse cx="170" cy="78" rx="46" ry="20"/>
+    <ellipse cx="520" cy="70" rx="60" ry="22"/>
+    <ellipse cx="470" cy="82" rx="40" ry="16"/>
+  </g>
+
+  <!-- круги-пятна -->
+  <circle cx="560" cy="380" r="70" fill="#DCEEF5"/>
+  <circle cx="70" cy="400" r="52" fill="#E2F3EC"/>
+
+  <!-- растение слева -->
+  <g>
+    <rect x="86" y="330" width="46" height="60" rx="10" fill="#CFE6EF"/>
+    <path d="M109 330 C 95 290, 70 285, 62 258 C 92 262, 106 288, 109 330 Z" fill="url(#leaf)"/>
+    <path d="M109 330 C 122 292, 148 286, 156 260 C 128 262, 112 290, 109 330 Z" fill="#9AD6BC"/>
+    <path d="M109 330 C 109 300, 109 280, 109 262" stroke="#5BB48F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- стоматологическое кресло (упрощённо, справа) -->
+  <g>
+    <rect x="430" y="300" width="150" height="26" rx="13" fill="#BFE0EC"/>
+    <rect x="452" y="250" width="106" height="60" rx="18" fill="#CFE9F2"/>
+    <rect x="540" y="205" width="34" height="80" rx="16" fill="#BFE0EC"/>
+    <rect x="470" y="326" width="14" height="52" rx="7" fill="#9FCBDC"/>
+    <rect x="520" y="326" width="14" height="52" rx="7" fill="#9FCBDC"/>
+    <rect x="440" y="376" width="120" height="12" rx="6" fill="#CFE6EF"/>
+  </g>
+
+  <!-- большой зуб по центру -->
+  <g>
+    <path d="M320 120
+             C 268 120, 236 156, 236 208
+             C 236 250, 252 268, 262 306
+             C 270 336, 274 372, 292 372
+             C 308 372, 306 340, 320 340
+             C 334 340, 332 372, 348 372
+             C 366 372, 370 336, 378 306
+             C 388 268, 404 250, 404 208
+             C 404 156, 372 120, 320 120 Z"
+          fill="url(#tooth)" stroke="#BFE0EC" stroke-width="6"/>
+    <!-- улыбка -->
+    <path d="M282 236 Q 320 272 358 236" stroke="#3E9BB5" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <!-- глаза -->
+    <circle cx="290" cy="196" r="9" fill="#22404E"/>
+    <circle cx="350" cy="196" r="9" fill="#22404E"/>
+    <!-- румянец -->
+    <ellipse cx="272" cy="220" rx="12" ry="7" fill="#F9D9DE" opacity="0.9"/>
+    <ellipse cx="368" cy="220" rx="12" ry="7" fill="#F9D9DE" opacity="0.9"/>
+    <!-- блик -->
+    <ellipse cx="278" cy="160" rx="16" ry="26" fill="#FFFFFF" opacity="0.8" transform="rotate(-18 278 160)"/>
+  </g>
+
+  <!-- искорки -->
+  <g fill="#4FA8C4">
+    <path d="M186 168 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z"/>
+    <path d="M470 150 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z"/>
+    <path d="M420 330 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z"/>
+  </g>
+
+  <!-- зубная щётка слева внизу -->
+  <g transform="rotate(-24 150 420)">
+    <rect x="120" y="412" width="110" height="14" rx="7" fill="#4FA8C4"/>
+    <rect x="222" y="404" width="34" height="30" rx="8" fill="#3E9BB5"/>
+    <g fill="#EAF4F8">
+      <rect x="228" y="396" width="5" height="12" rx="2.5"/>
+      <rect x="236" y="396" width="5" height="12" rx="2.5"/>
+      <rect x="244" y="396" width="5" height="12" rx="2.5"/>
+    </g>
+  </g>
+</svg>

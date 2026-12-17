@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Пустое состояние: календарь без записей">
+  <rect x="40" y="50" width="240" height="160" rx="16" fill="#FFFFFF" stroke="#CFE6EF" stroke-width="4"/>
+  <rect x="40" y="50" width="240" height="42" rx="16" fill="#4FA8C4"/>
+  <rect x="40" y="76" width="240" height="16" fill="#4FA8C4"/>
+  <circle cx="96" cy="38" r="8" fill="#3E9BB5"/>
+  <circle cx="224" cy="38" r="8" fill="#3E9BB5"/>
+  <!-- пустые строки -->
+  <g stroke="#E3F1F6" stroke-width="10" stroke-linecap="round">
+    <line x1="72" y1="122" x2="248" y2="122"/>
+    <line x1="72" y1="152" x2="248" y2="152"/>
+    <line x1="72" y1="182" x2="180" y2="182"/>
+  </g>
+  <!-- Smile -->
+  <g>
+    <circle cx="252" cy="176" r="34" fill="#E2F3EC"/>
+    <path d="M238 172 q 14 16 28 0" stroke="#5BB48F" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle cx="242" cy="160" r="4" fill="#5BB48F"/>
+    <circle cx="262" cy="160" r="4" fill="#5BB48F"/>
+  </g>
+</svg>

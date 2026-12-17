@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стоматология «Улыбка» — запись онлайн</title>
+  <meta name="description" content="Учебный лендинг стоматологии: услуги, цены и онлайн-запись без звонка.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <img src="img/favicon.svg" alt="" width="36" height="36">
+      <span>Улыбка</span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#contacts">Контакты</a>
+      <a href="/admin" id="nav-admin" hidden>Админка</a>
+      <span id="nav-user" hidden></span>
+      <button type="button" class="btn btn-ghost btn-small" id="btn-auth">Войти</button>
+      <button type="button" class="btn btn-primary btn-small" id="btn-logout" hidden>Выйти</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Забота о вашей улыбке — без звонков</h1>
+        <p class="lead">
+          Выберите услугу, дату и удобное время онлайн.
+          Статус записи и ответ клиники — в личном кабинете.
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="cta-book">Записаться</button>
+          <a class="btn btn-ghost" href="#services">Смотреть услуги</a>
+        </div>
+      </div>
+      <img class="hero-art" src="img/hero.svg"
+           alt="Иллюстрация: улыбающийся зуб в светлом кабинете стоматологии">
+    </div>
+    <img class="wave-divider" src="img/wave.svg" alt="" aria-hidden="true">
+  </div>
+
+  <!-- Услуги -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <h2 id="services-title">Услуги и цены</h2>
+      <div class="services-grid" id="services-grid">
+        <!-- карточки подгружаются из /api/services -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Авторизация -->
+  <section id="auth" aria-labelledby="auth-title" hidden>
+    <div class="container">
+      <h2 id="auth-title">Вход и регистрация</h2>
+      <div class="auth-layout">
+        <img class="auth-art" src="img/login.svg"
+             alt="Иллюстрация: зуб с ключом и щитом — безопасный вход в кабинет">
+        <div class="card">
+          <div class="tabs" role="tablist" aria-label="Режим авторизации">
+            <button type="button" class="tab-btn" id="tab-login" role="tab"
+                    aria-selected="true" aria-controls="panel-login">Вход</button>
+            <button type="button" class="tab-btn" id="tab-register" role="tab"
+                    aria-selected="false" aria-controls="panel-register">Регистрация</button>
+          </div>
+
+          <!-- Вход -->
+          <form id="panel-login" class="form-grid" role="tabpanel" aria-labelledby="tab-login" novalidate>
+            <div class="field">
+              <label for="login-login">Логин</label>
+              <input type="text" id="login-login" name="login" autocomplete="username" required>
+              <span class="error" id="err-login-login" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="login-password">Пароль</label>
+              <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+              <span class="error" id="err-login-password" aria-live="polite"></span>
+            </div>
+            <p class="form-message" id="msg-login" role="alert"></p>
+            <button type="submit" class="btn btn-primary">Войти</button>
+          </form>
+
+          <!-- Регистрация -->
+          <form id="panel-register" class="form-grid" role="tabpanel" aria-labelledby="tab-register" novalidate hidden>
+            <div class="field">
+              <label for="reg-login">Логин</label>
+              <input type="text" id="reg-login" name="login" autocomplete="username" required>
+              <span class="error" id="err-reg-login" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="reg-password">Пароль (минимум 6 символов)</label>
+              <input type="password" id="reg-password" name="password" autocomplete="new-password" required>
+              <span class="error" id="err-reg-password" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="reg-fullname">ФИО</label>
+              <input type="text" id="reg-fullname" name="full_name" autocomplete="name" required>
+              <span class="error" id="err-reg-fullname" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="reg-contact">Телефон или email</label>
+              <input type="text" id="reg-contact" name="contact" autocomplete="tel" required>
+              <span class="error" id="err-reg-contact" aria-live="polite"></span>
+            </div>
+            <p class="form-message" id="msg-register" role="alert"></p>
+            <button type="submit" class="btn btn-mint">Зарегистрироваться</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Запись -->
+  <section id="booking" aria-labelledby="booking-title" hidden>
+    <div class="container">
+      <h2 id="booking-title">Онлайн-запись</h2>
+      <div class="card" style="max-width: 560px;">
+        <form id="booking-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="bk-service">Услуга</label>
+            <select id="bk-service" name="service" required></select>
+            <span class="error" id="err-bk-service" aria-live="polite"></span>
+          </div>
+          <p class="total-line">Итого: <span id="bk-total">—</span></p>
+          <div class="field">
+            <label for="bk-date">Дата приёма</label>
+            <input type="date" id="bk-date" name="date" required>
+            <span class="error" id="err-bk-date" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <span id="slots-label" style="font-weight:600;">Свободное время</span>
+            <div class="slots" id="bk-slots" role="group" aria-labelledby="slots-label">
+              <span class="error" id="err-bk-time" aria-live="polite"></span>
+            </div>
+            <input type="hidden" name="time" id="bk-time">
+          </div>
+          <div class="field">
+            <label for="bk-comment">Комментарий (необязательно)</label>
+            <textarea id="bk-comment" name="comment" rows="3" maxlength="500"></textarea>
+            <span class="error" id="err-bk-comment" aria-live="polite"></span>
+          </div>
+          <p class="form-message" id="msg-booking" role="alert"></p>
+          <button type="submit" class="btn btn-primary">Записаться</button>
+          <p class="note" style="color:var(--ink-soft);font-size:.85rem;">
+            При сетевой ошибке введённые данные сохраняются — форма не очищается.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Личный кабинет -->
+  <section id="cabinet" aria-labelledby="cabinet-title" hidden>
+    <div class="container">
+      <h2 id="cabinet-title">Личный кабинет</h2>
+      <p id="cabinet-welcome" style="color:var(--ink-soft);"></p>
+      <div id="bookings-list">
+        <!-- записи подгружаются из /api/bookings -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" aria-labelledby="contacts-title">
+    <div class="container">
+      <h2 id="contacts-title">Контакты</h2>
+      <div class="contacts-card">
+        <div><strong>Клиника:</strong> «Улыбка» (учебный проект)</div>
+        <div><strong>Email:</strong> client@example.com</div>
+        <div><strong>Часы приёма:</strong> 09:00–18:00, слоты каждый час</div>
+        <div><strong>Адрес:</strong> вымышленный, учебный проект</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    Учебный проект «Улыбка». Данные демонстрационные, оплата и SMS не подключены.
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

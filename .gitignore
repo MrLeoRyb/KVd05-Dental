@@ -7,3 +7,4 @@ KVd05_Шаблоны_финального_проекта.zip
 *.sqlite3
 .venv/
 venv/
+csv/

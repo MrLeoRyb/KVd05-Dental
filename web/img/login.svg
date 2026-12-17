@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Иллюстрация для страницы входа: зуб с ключом от кабинета">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF4F8"/>
+      <stop offset="1" stop-color="#F7FAFB"/>
+    </linearGradient>
+    <linearGradient id="tooth2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F1F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="20" fill="url(#bg2)"/>
+  <circle cx="400" cy="300" r="60" fill="#E2F3EC"/>
+  <circle cx="70" cy="60" r="44" fill="#DCEEF5"/>
+
+  <!-- зуб -->
+  <g>
+    <path d="M240 70 c-46 0 -74 32 -74 74 c0 34 13 44 20 68 c6 22 7 46 22 46 c13 0 12 -26 32 -26 c20 0 19 26 32 26 c15 0 16 -24 22 -46 c7 -24 20 -34 20 -68 c0 -42 -28 -74 -74 -74 Z"
+          fill="url(#tooth2)" stroke="#BFE0EC" stroke-width="5"/>
+    <path d="M212 150 q 10 12 20 0" stroke="#22404E" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M248 150 q 10 12 20 0" stroke="#22404E" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M222 182 q 18 16 36 0" stroke="#3E9BB5" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- ключ -->
+  <g transform="rotate(-20 330 250)">
+    <circle cx="316" cy="250" r="20" fill="none" stroke="#7FC8A9" stroke-width="9"/>
+    <rect x="332" y="245" width="60" height="10" rx="5" fill="#7FC8A9"/>
+    <rect x="368" y="255" width="8" height="14" rx="3" fill="#5BB48F"/>
+    <rect x="382" y="255" width="8" height="10" rx="3" fill="#5BB48F"/>
+  </g>
+
+  <!-- щит с галочкой -->
+  <g>
+    <path d="M120 220 l34 -12 l34 12 v30 c0 24 -16 38 -34 46 c-18 -8 -34 -22 -34 -46 Z" fill="#4FA8C4"/>
+    <path d="M138 250 l12 12 l22 -24" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
