@@ -1,0 +1,9 @@
+runtime/
+__pycache__/
+.env
+*.pyc
+KVd05_Шаблоны_финального_проекта.zip
+*.db
+*.sqlite3
+.venv/
+venv/

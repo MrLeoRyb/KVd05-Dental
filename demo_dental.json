@@ -1,0 +1,20 @@
+{
+  "clinic": "Улыбка",
+  "currency": "RUB",
+  "services": [
+    {
+      "name": "Пломба",
+      "price": 4500
+    },
+    {
+      "name": "Гигиеническая чистка",
+      "price": 4000
+    },
+    {
+      "name": "Брекеты",
+      "price": 120000,
+      "note": "За установку"
+    }
+  ],
+  "contact": "client@example.com"
+}
